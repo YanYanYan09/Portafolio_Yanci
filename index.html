@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <!-- Animate.css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <!-- AOS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+    <!-- FUENTE -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comforter&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <!-- ICONO -->
+    <link rel="icon" type="image/png" href="assets/logo.png">
+    <link rel="stylesheet" href="style.css" />
+    <title>Portafolio | Yanci Herrera</title>
+</head>
+
+<body>
+  <div class="pageOverlay inicio">
+    <!-- Navegación -->
+    <nav class="animate__animated animate__fadeInDown">
+        <span class="navLogo">
+            <img src="assets/logo.png" alt="Logo Yanci Herrera">
+        </span>
+        
+        <ul class="navLinks" id="navLinks">
+            <li><a href="index.html" class="active">Inicio</a></li>
+            <li><a href="galeria.html">Proyectos</a></li>
+            <li><a href="about.html">Sobre mí</a></li>
+            <li><a href="#" class="navContactBtn" id="navContactBtnIndex">Contacto</a></li>
+        </ul>
+        <button class="navHamburger" id="menuBtn" aria-label="Abrir menú">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- Contenido -->
+    <main>
+      <section class="hero">
+        <div class="heroCard">
+          
+          <!-- Izquierda -->
+           <!-- <div class="heroLeft"> -->
+          <div class="heroLeft" data-aos="fade-right" data-aos-duration="800">
+            <span class="heroTag">Ingeniera Multimedia</span>
+            <h1 class="heroTitle">
+              PORTAFOLIO
+              <span class="heroName">Yanci Herrera</span>
+            </h1>
+            <p class="heroPhrase">
+              Me dejo llevar al crear,<br>los límites son solo el punto de partida.
+            </p>
+            <div class="heroCta">
+              <a href="about.html" class="button">
+                <span>Sobre mí</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Centro -->
+          <div class="heroModel">
+            <div class="modelContainer">
+              <img src="assets/YO_1.png" alt="Avatar 3D de Yanci saludando" id="modeloImg" />
+            </div>
+          </div>
+
+          <!-- Derecha --> 
+          <div class="heroRight" data-aos="fade-left" data-aos-duration="800">
+            <span class="ambitosLabel">¿Qué lado de mí quieres ver?</span>
+            <a href="galeria.html?ambito=3d" class="ambitoBtn">
+              <span>Modelado / Texturizado</span>
+              <i class="fa-sharp-duotone fa-solid fa-angles-right"></i>
+            </a>
+            <a href="galeria.html?ambito=animacion" class="ambitoBtn">
+              <span>Animación</span>
+              <i class="fa-sharp-duotone fa-solid fa-angles-right"></i>
+            </a>
+            <a href="galeria.html?ambito=rig-vfx" class="ambitoBtn">
+              <span>Rigging / VFX</span>
+              <i class="fa-sharp-duotone fa-solid fa-angles-right"></i>
+            </a>
+            <a href="galeria.html?ambito=concept" class="ambitoBtn">
+              <span>Diseño / Concept Art</span>
+              <i class="fa-sharp-duotone fa-solid fa-angles-right"></i>
+            </a>
+            <a href="galeria.html?ambito=interactivo" class="ambitoBtn">
+              <span>Desarrollo Interactivo</span>
+              <i class="fa-sharp-duotone fa-solid fa-angles-right"></i>
+            </a>
+            <a href="galeria.html?ambito=web" class="ambitoBtn">
+              <span>Desarrollo Web</span>
+              <i class="fa-sharp-duotone fa-solid fa-angles-right"></i>
+            </a>
+            <a href="galeria.html?ambito=audiovisual" class="ambitoBtn">
+              <span>Audiovisual</span>
+              <i class="fa-sharp-duotone fa-solid fa-angles-right"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>© 2026 Yanci Herrera | Ingeniera Multimedia</span>
+      <span>Hecho con 🖤 y mucho café</span>
+    </footer>
+  </div>
+
+<!-- MODAL CONTACTO -->
+  <div class="contactOverlay" id="contactOverlay" role="dialog" aria-modal="true" aria-label="Formulario de contacto">
+    <div class="contactModal">
+      <button class="contactClose" id="contactClose" aria-label="Cerrar">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div class="contactModalHead">
+        <span class="contactEyebrow">Hablemos</span>
+        <h2 class="contactModalTitle">Contacto</h2>
+        <div class="contactDivider"></div>
+      </div>
+      <div class="contactModalBody">
+        <div class="contactModalLeft">
+          <p class="contactModalBlurb">
+            ¿Tienes un proyecto en mente? ¿Quieres que colaboremos o simplemente decirme hola?
+            Escríbeme, no muerdo.
+          </p>
+          <blockquote class="contactQuote">
+            "Me dejo llevar al crear <br>los límites son solo el punto de partida."
+          </blockquote>
+          <div class="contactSocial">
+            <a href="https://github.com/YanYanYan09" target="_blank" class="contactSocialBtn" aria-label="GitHub">
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="https://www.instagram.com/multi_yan?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="contactSocialBtn" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="mailto:yanyanyan0904@gmail.com" class="contactSocialBtn" aria-label="Email">
+              <i class="fa-solid fa-envelope"></i>
+            </a>
+          </div>
+        </div>
+        <form class="contactForm" id="contactForm"
+              action="https://formspree.io/f/xaqzwdnk"
+              method="POST">
+          <div class="formGroup">
+            <label class="formLabel" for="nombre">Nombre</label>
+            <input class="formInput" id="nombre" name="nombre" type="text" placeholder="Tu nombre" required>
+          </div>
+          <div class="formGroup">
+            <label class="formLabel" for="correo">Correo</label>
+            <input class="formInput" id="correo" name="email" type="email" placeholder="tus@correo.com" required>
+          </div>
+          <div class="formGroup">
+            <label class="formLabel" for="mensaje">Mensaje</label>
+            <textarea class="formTextarea" id="mensaje" name="mensaje" placeholder="Cuéntame sobre tu proyecto..." required></textarea>
+          </div>
+          <button type="submit" class="formSubmit">
+            <i class="fa-solid fa-paper-plane"></i> Enviar mensaje
+          </button>
+          <div class="formSuccess" id="formSuccess" style="display:none;">
+            <i class="fa-solid fa-circle-check"></i> ¡Mensaje enviado! Te respondo pronto.
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
