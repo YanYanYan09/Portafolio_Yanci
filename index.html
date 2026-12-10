@@ -3,173 +3,251 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-    <!-- Animate.css -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
-    <!-- AOS -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
-    <!-- FUENTE -->
+    <!-- FONTS -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Comforter&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
-    <!-- ICONO -->
-    <link rel="icon" type="image/png" href="assets/logo.png">
-    <link rel="stylesheet" href="style.css" />
-    <title>Portafolio | Yanci Herrera</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Rubik:wght@700;800&display=swap" rel="stylesheet">
+    <!-- INFO -->
+    <title>Yanci Herrera | Portafolio</title>
+    <!-- Comprueba que este favicon se vea en una pestaña clara (debe ser el logo morado) -->
+    <link rel="icon" type="image/webp" href="img/IU/LogoMorado.webp">
+    <meta property="og:title" content="Yanci Herrera | Artista 2D/3D">
+    <meta property="og:description" content="Portafolio de arte 3D y 2D para videojuegos y animación.">
+    <meta property="og:type" content="website">
+    <!-- Si la vista previa no sale en WhatsApp/LinkedIn, exporta preview.jpg (1200x630) y cambia aquí la ruta -->
+    <meta property="og:image" content="https://yanyanyan09.github.io/Portafolio/img/IU/preview.webp">
+    <meta property="og:url" content="https://yanyanyan09.github.io/Portafolio/index.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="stylesheet" href="styles.css" />
 </head>
-
 <body>
-  <div class="pageOverlay inicio">
     <!-- Navegación -->
-    <nav class="animate__animated animate__fadeInDown">
-        <span class="navLogo">
-            <img src="assets/logo.png" alt="Logo Yanci Herrera">
-        </span>
-        
-        <ul class="navLinks" id="navLinks">
-            <li><a href="index.html" class="active">Inicio</a></li>
-            <li><a href="galeria.html">Proyectos</a></li>
-            <li><a href="about.html">Sobre mí</a></li>
-            <li><a href="#" class="navContactBtn" id="navContactBtnIndex">Contacto</a></li>
-        </ul>
-        <button class="navHamburger" id="menuBtn" aria-label="Abrir menú">
-            <span></span><span></span><span></span>
-        </button>
-    </nav>
-
-    <!-- Contenido -->
-    <main>
-      <section class="hero">
-        <div class="heroCard">
-          
-          <!-- Izquierda -->
-           <!-- <div class="heroLeft"> -->
-          <div class="heroLeft" data-aos="fade-right" data-aos-duration="800">
-            <span class="heroTag">Ingeniera Multimedia</span>
-            <h1 class="heroTitle">
-              PORTAFOLIO
-              <span class="heroName">Yanci Herrera</span>
-            </h1>
-            <p class="heroPhrase">
-              Me dejo llevar al crear,<br>los límites son solo el punto de partida.
-            </p>
-            <div class="heroCta">
-              <a href="about.html" class="button">
-                <span>Sobre mí</span>
-              </a>
-            </div>
-          </div>
-
-          <!-- Centro -->
-          <div class="heroModel">
-            <div class="modelContainer">
-              <img src="assets/YO_1.png" alt="Avatar 3D de Yanci saludando" id="modeloImg" />
-            </div>
-          </div>
-
-          <!-- Derecha --> 
-          <div class="heroRight" data-aos="fade-left" data-aos-duration="800">
-            <span class="ambitosLabel">¿Qué lado de mí quieres ver?</span>
-            <a href="galeria.html?ambito=3d" class="ambitoBtn">
-              <span>Modelado / Texturizado</span>
-              <i class="fa-sharp-duotone fa-solid fa-angles-right"></i>
+    <header class="nav">
+        <div class="wrap">
+            <a class="marca" href="#inicio">
+                <img src="img/IU/LogoMorado.webp" alt="Yanci Herrera">
             </a>
-            <a href="galeria.html?ambito=animacion" class="ambitoBtn">
-              <span>Animación</span>
-              <i class="fa-sharp-duotone fa-solid fa-angles-right"></i>
-            </a>
-            <a href="galeria.html?ambito=rig-vfx" class="ambitoBtn">
-              <span>Rigging / VFX</span>
-              <i class="fa-sharp-duotone fa-solid fa-angles-right"></i>
-            </a>
-            <a href="galeria.html?ambito=concept" class="ambitoBtn">
-              <span>Diseño / Concept Art</span>
-              <i class="fa-sharp-duotone fa-solid fa-angles-right"></i>
-            </a>
-            <a href="galeria.html?ambito=interactivo" class="ambitoBtn">
-              <span>Desarrollo Interactivo</span>
-              <i class="fa-sharp-duotone fa-solid fa-angles-right"></i>
-            </a>
-            <a href="galeria.html?ambito=web" class="ambitoBtn">
-              <span>Desarrollo Web</span>
-              <i class="fa-sharp-duotone fa-solid fa-angles-right"></i>
-            </a>
-            <a href="galeria.html?ambito=audiovisual" class="ambitoBtn">
-              <span>Audiovisual</span>
-              <i class="fa-sharp-duotone fa-solid fa-angles-right"></i>
-            </a>
-          </div>
+            <nav><ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#sobre-mi">Sobre mí</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+            </ul></nav>
         </div>
-      </section>
+    </header>
+    <main>
+
+        <!-- PORTADA -->
+        <section class="portada" id="inicio">
+            <!-- TÍTULO -->
+            <div class="encabezado-portada">
+                <h1>PORTAFOLIO</h1>
+                <h2>YANCI HERRERA  |  ARTISTA 2D/3D</h2>
+            </div>
+            <!-- PERSONAJES -->
+            <div class="versiones">
+                <figure class="version boceto">
+                    <img src="img/IU/YanBoceto.webp" alt="Personaje en boceto">
+                </figure>
+
+                <figure class="version concept">
+                    <img src="img/IU/YanConcept.webp" alt="Personaje en concept art">
+                </figure>
+
+                <figure class="version principal">
+                    <img src="img/IU/Yan3D.webp" alt="Personaje en 3D">
+                </figure>
+
+                <figure class="version vector">
+                    <img src="img/IU/YanVector.webp" alt="Personaje vectorizado">
+                </figure>
+
+                <figure class="version pixel">
+                    <img src="img/IU/YanPixel.webp" alt="Personaje en pixel art">
+                </figure>
+
+            </div>
+
+            <!-- FRANJA INFERIOR -->
+            <div class="franja">
+                <span>COLOMBIA</span>
+
+                <!-- Sigue bajando -->
+                <a class="sigue" href="#proyectos" aria-label="Sigue bajando hasta los proyectos">
+                    <span>Sigue bajando</span>
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M12 5v14M6 13l6 6 6-6"/>
+                    </svg>
+                </a>
+
+                <span>2026</span>
+            </div>
+        </section>
+
+        <!-- PROYECTOS -->
+        <section class="seccion proyectos" id="proyectos">
+            <div class="wrap">
+                <h2>Proyectos</h2>
+                <div class="tarjetas">
+                    <a class="tarjeta-proyecto" href="proyectos/proyecto3d.html">
+                        <div class="miniatura">
+                            <img src="img/IU/preview3.webp" alt="Arte 3D" loading="lazy" decoding="async">
+                            <span class="ir" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg>
+                            </span>
+                        </div>
+                        <h3>ARTE 3D</h3>
+                        <p>Modelado | Texturizado | Animación | Render</p>
+                    </a>
+                    <a class="tarjeta-proyecto" href="proyectos/proyecto2d.html">
+                        <div class="miniatura">
+                            <img src="img/IU/preview2.webp" alt="Arte 2D" loading="lazy" decoding="async">
+                            <span class="ir" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg>
+                            </span>
+                        </div>
+                        <h3>ARTE 2D</h3>
+                        <p>Ilustración | Concept art | Pixel art</p>
+                    </a>
+                    <a class="tarjeta-proyecto" href="proyectos/proyectoMulti.html">
+                        <div class="miniatura">
+                            <img src="img/IU/previewM.webp" alt="Proyectos multidisciplinarios" loading="lazy" decoding="async">
+                            <span class="ir" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg>
+                            </span>
+                        </div>
+                        <h3>MULTIDISCIPLINARIO</h3>
+                        <p>Videojuegos | Proyectos multimedia | Diseño integral</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SOBRE MÍ -->
+        <section class="seccion sobre-mi" id="sobre-mi">
+            <div class="wrap">
+                <h2>Sobre mí</h2>
+                <div class="sobre-mi-contenido">
+
+                    <div class="sobre-mi-foto">
+                        <img src="img/IU/FotoYo.webp" alt="Yanci Herrera" loading="lazy" decoding="async">
+
+                        <p class="busco">
+                            Busco prácticas en el periodo 2027-1 en diseño 2D/3D y arte para videojuegos.
+                        </p>
+                    </div>
+
+                    <div class="sobre-mi-texto">
+                        <p>¡Hola! Soy Yanci, estudiante de Ingeniería Multimedia de la Universidad de San Buenaventura, Medellín. Me enfoco en el arte 2D y 3D para videojuegos y animación, y lo que más disfruto es darle vida a personajes y crear experiencias que combinan lo digital y lo artístico.</p>
+                        <p>También he trabajado con Unity, C# y desarrollo web, lo que me permite comprender el proceso creativo desde el diseño hasta su implementación.</p>
+
+                        <!-- LOGROS ACADÉMICOS -->
+                        <div class="logros-academicos">
+
+                            <!-- Semestre -->
+                            <div class="logro">
+                                <svg viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="1.6"
+                                    stroke-linecap="round" stroke-linejoin="round"
+                                    aria-hidden="true">
+                                    <path d="M2 10L12 4L22 10L12 16L2 10Z"/>
+                                    <path d="M6 12.5V18Q12 23 18 18V12.5"/>
+                                    <path d="M22 10V17"/>
+                                </svg>
+
+                                <strong>9.º</strong>
+                                <span>Próximo semestre</span>
+                            </div>
+
+                            <!-- Promedio -->
+                            <div class="logro">
+                                <svg viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="1.6"
+                                    stroke-linecap="round" stroke-linejoin="round"
+                                    aria-hidden="true">
+                                    <circle cx="12" cy="8" r="6"/>
+                                    <path d="M8 13L6 22L12 19L18 22L16 13"/>
+                                    <path d="M12 5L13 7L15 8L13 9L12 11L11 9L9 8L11 7Z"/>
+                                </svg>
+
+                                <strong>4.5 / 5.0</strong>
+                                <span>Promedio acumulado</span>
+                            </div>
+
+                            <!-- Becas -->
+                            <div class="logro">
+                                <svg viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="1.6"
+                                    stroke-linecap="round" stroke-linejoin="round"
+                                    aria-hidden="true">
+                                    <path d="M8 3H16V10A4 4 0 0 1 8 10Z"/>
+                                    <path d="M8 5H3V7A5 5 0 0 0 8 12"/>
+                                    <path d="M16 5H21V7A5 5 0 0 1 16 12"/>
+                                    <path d="M12 14V20M7 21H17"/>
+                                </svg>
+
+                                <strong>Becas</strong>
+                                <span>EPM y Excelencia Académica</span>
+                            </div>
+
+                        </div>
+
+                        <!-- HERRAMIENTAS -->
+                        <div class="sobre-mi-herramientas">
+                            <h3>Herramientas</h3>
+                            <div class="herramientas">
+                                <div class="grupo">
+                                    <ul class="logos">
+                                        <li><img src="img/IU/skills/Maya.png" alt="Maya" title="Maya" loading="lazy"></li>
+                                        <li><img src="img/IU/skills/Blender.png" alt="Blender" title="Blender" loading="lazy"></li>
+                                        <li><img src="img/IU/skills/Substance.png" alt="Substance Painter" title="Substance Painter" loading="lazy"></li>
+                                    </ul>
+                                    <p class="grupo-nombre">3D</p>
+                                </div>
+                                <div class="grupo">
+                                    <ul class="logos">
+                                        <li><img src="img/IU/skills/Photoshop.png" alt="Photoshop" title="Photoshop" loading="lazy"></li>
+                                        <li><img src="img/IU/skills/Illustrator.png" alt="Illustrator" title="Illustrator" loading="lazy"></li>
+                                        <li><img src="img/IU/skills/Figma.png" alt="Figma" title="Figma" loading="lazy"></li>
+                                    </ul>
+                                    <p class="grupo-nombre">2D y diseño</p>
+                                </div>
+                                <div class="grupo">
+                                    <ul class="logos">
+                                        <li><img src="img/IU/skills/Unity.png" alt="Unity" title="Unity" loading="lazy"></li>
+                                        <li><img src="img/IU/skills/After.png" alt="After Effects" title="After Effects" loading="lazy"></li>
+                                        <li><img src="img/IU/skills/Premiere.png" alt="Premiere Pro" title="Premiere Pro" loading="lazy"></li>
+                                    </ul>
+                                    <p class="grupo-nombre">Motor y video</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACTO -->
+        <section class="seccion contacto" id="contacto">
+            <div class="wrap">
+                <h2>Contacto</h2>
+                <p class="contacto-texto">Estoy buscando prácticas en arte 2D/3D para videojuegos y animación. Estoy disponible para trabajar remoto o presencial. Escríbeme y te respondo lo antes posible.</p>
+                <a class="boton-correo" href="mailto:yanci.herrera09@gmail.com">yanci.herrera09@gmail.com</a>
+                <ul class="contacto-enlaces">
+                    <li><a href="https://www.instagram.com/multi_yan" target="_blank" rel="noopener">Instagram</a></li>
+                    <li><a href="https://www.linkedin.com/in/yanci-caterine-herrera-acevedo-aa6552446" target="_blank" rel="noopener">LinkedIn</a></li>
+                    <li><a href="https://wa.me/573004970981" target="_blank" rel="noopener">WhatsApp · 300 497 0981</a></li>
+                </ul>
+            </div>
+        </section>
     </main>
 
-    <footer>
-      <span>© 2026 Yanci Herrera | Ingeniera Multimedia</span>
-      <span>Hecho con 🖤 y mucho café</span>
+    <footer class="pie">
+        <span>© 2026 Yanci Herrera | Ingeniería Multimedia</span>
+        <span>Hecho con ♥ y mucho té</span>
     </footer>
-  </div>
-
-<!-- MODAL CONTACTO -->
-  <div class="contactOverlay" id="contactOverlay" role="dialog" aria-modal="true" aria-label="Formulario de contacto">
-    <div class="contactModal">
-      <button class="contactClose" id="contactClose" aria-label="Cerrar">
-        <i class="fa-solid fa-xmark"></i>
-      </button>
-      <div class="contactModalHead">
-        <span class="contactEyebrow">Hablemos</span>
-        <h2 class="contactModalTitle">Contacto</h2>
-        <div class="contactDivider"></div>
-      </div>
-      <div class="contactModalBody">
-        <div class="contactModalLeft">
-          <p class="contactModalBlurb">
-            ¿Tienes un proyecto en mente? ¿Quieres que colaboremos o simplemente decirme hola?
-            Escríbeme, no muerdo.
-          </p>
-          <blockquote class="contactQuote">
-            "Me dejo llevar al crear <br>los límites son solo el punto de partida."
-          </blockquote>
-          <div class="contactSocial">
-            <a href="https://github.com/YanYanYan09" target="_blank" class="contactSocialBtn" aria-label="GitHub">
-              <i class="fa-brands fa-github"></i>
-            </a>
-            <a href="https://www.instagram.com/multi_yan?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="contactSocialBtn" aria-label="Instagram">
-              <i class="fa-brands fa-instagram"></i>
-            </a>
-            <a href="mailto:yanyanyan0904@gmail.com" class="contactSocialBtn" aria-label="Email">
-              <i class="fa-solid fa-envelope"></i>
-            </a>
-          </div>
-        </div>
-        <form class="contactForm" id="contactForm"
-              action="https://formspree.io/f/xaqzwdnk"
-              method="POST">
-          <div class="formGroup">
-            <label class="formLabel" for="nombre">Nombre</label>
-            <input class="formInput" id="nombre" name="nombre" type="text" placeholder="Tu nombre" required>
-          </div>
-          <div class="formGroup">
-            <label class="formLabel" for="correo">Correo</label>
-            <input class="formInput" id="correo" name="email" type="email" placeholder="tus@correo.com" required>
-          </div>
-          <div class="formGroup">
-            <label class="formLabel" for="mensaje">Mensaje</label>
-            <textarea class="formTextarea" id="mensaje" name="mensaje" placeholder="Cuéntame sobre tu proyecto..." required></textarea>
-          </div>
-          <button type="submit" class="formSubmit">
-            <i class="fa-solid fa-paper-plane"></i> Enviar mensaje
-          </button>
-          <div class="formSuccess" id="formSuccess" style="display:none;">
-            <i class="fa-solid fa-circle-check"></i> ¡Mensaje enviado! Te respondo pronto.
-          </div>
-        </form>
-      </div>
-    </div>
-  </div>
-
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
-  <script src="script.js"></script>
+    <script src="../lightbox.js" defer></script>
 </body>
 </html>
+<!-- YAN -->
